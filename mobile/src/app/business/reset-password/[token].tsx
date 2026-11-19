@@ -139,7 +139,7 @@ const handleResetPassword = async () => {
 
     Alert.alert(
       "Connection Error",
-      "Could not connect to BookEasy. Check your internet connection."
+      "Could not connect to BYAT. Check your internet connection."
     );
   } finally {
     setLoading(false);

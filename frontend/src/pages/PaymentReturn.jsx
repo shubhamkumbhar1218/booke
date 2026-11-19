@@ -41,13 +41,13 @@ async function verifySubscription() {
 if (provider === "razorpay") {
   if (!orderId) {
     setStatus("NO_REFERENCE");
-    setMessage("The BookEasy payment reference is missing.");
+    setMessage("The BYAT payment reference is missing.");
     return;
   }
 
   setChecking(true);
   setStatus("VERIFYING");
-  setMessage("Checking your Razorpay payment with BookEasy...");
+  setMessage("Checking your Razorpay payment with BYAT...");
 
   try {
     const response = await fetch(`${API}/payments/razorpay/status`, {
@@ -168,7 +168,7 @@ if (provider === "razorpay") {
     ) {
       setStatus("AUTHORIZED");
       setMessage(
-        "Your BookEasy paid plan is active. Open your subscription page to confirm your updated plan."
+        "Your BYAT paid plan is active. Open your subscription page to confirm your updated plan."
       );
     } else if (
       data.authorizationStatus === "FAILURE" ||
@@ -223,7 +223,7 @@ if (provider === "razorpay") {
           boxSizing: "border-box",
         }}
       >
-        <h1>BookEasy Subscription</h1>
+        <h1>BYAT Subscription</h1>
 
         <h2>
           {status === "VERIFYING"

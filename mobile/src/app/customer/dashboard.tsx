@@ -107,17 +107,17 @@ const faqs = [
   {
     question: "What if my booking is not confirmed?",
     answer:
-      "Open My Bookings to check the latest status. If you need assistance, contact the business or BookEasy Management.",
+      "Open My Bookings to check the latest status. If you need assistance, contact the business or BYAT Management.",
   },
   {
     question: "Do I need to register to book?",
     answer:
-      "BookEasy supports customer bookings without requiring a customer account. Follow the booking instructions shown for the selected business.",
+      "BYAT supports customer bookings without requiring a customer account. Follow the booking instructions shown for the selected business.",
   },
   {
-    question: "How do I contact BookEasy support?",
+    question: "How do I contact BYAT support?",
     answer:
-      "Email support.bookeasy@gmail.com or call +91 9022284532 for help.",
+      "Email support.byat@gmail.com or call +91 9022284532 for help.",
   },
 ];
 

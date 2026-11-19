@@ -192,7 +192,7 @@ export default function BusinessRegister() {
             </Text>
 
             <Text style={styles.subtitle}>
-              Start accepting online appointments with BookEasy.
+              Start accepting online appointments with BYAT.
             </Text>
           </View>
         </View>

@@ -256,8 +256,8 @@ export default function BusinessSubscription() {
 }
 
       const paymentData = await RazorpayCheckout.open({
-        description: `BookEasy STARTER ${selectedBillingPeriod} plan`,
-        name: "BookEasy",
+        description: `BYAT STARTER ${selectedBillingPeriod} plan`,
+        name: "BYAT",
         currency: result.currency || "INR",
         key: result.keyId,
         amount: result.amount,
@@ -310,7 +310,7 @@ const handleContact = async (url: string) => {
   } catch {
     Alert.alert(
       "Unable to open",
-      "Please try again or contact BookEasy Management directly."
+      "Please try again or contact BYAT Management directly."
     );
   }
 };
@@ -416,7 +416,7 @@ const handleContact = async (url: string) => {
   <View style={styles.headerText}>
     <Text style={styles.heading}>Subscription</Text>
     <Text style={styles.muted}>
-      Manage your BookEasy plan
+      Manage your BYAT plan
     </Text>
   </View>
   <Text style={styles.crown}>*</Text>
@@ -737,7 +737,7 @@ const handleContact = async (url: string) => {
           <Text style={styles.noteTitle}>Secure subscription checkout</Text>
 <Text style={styles.noteText}>
   Complete your payment securely through Razorpay. Your plan will
-  update after BookEasy verifies the payment.
+  update after BYAT verifies the payment.
 </Text>
         </View>
 
@@ -750,7 +750,7 @@ const handleContact = async (url: string) => {
 
     <View style={styles.contactHeadingContainer}>
       <Text style={styles.contactEyebrow}>
-        BOOKEASY SUPPORT
+        BYAT SUPPORT
       </Text>
 
       <Text style={styles.contactTitle}>
@@ -767,11 +767,11 @@ const handleContact = async (url: string) => {
   <TouchableOpacity
     style={styles.contactAction}
     onPress={() =>
-      handleContact("mailto:support.bookeasy@gmail.com")
+      handleContact("mailto:support.byat@gmail.com")
     }
     activeOpacity={0.75}
     accessibilityRole="button"
-    accessibilityLabel="Email BookEasy Management"
+    accessibilityLabel="Email BYAT Management"
   >
     <View style={styles.contactActionIconBox}>
       <Text style={styles.contactActionIcon}>✉️</Text>
@@ -782,7 +782,7 @@ const handleContact = async (url: string) => {
         Email our team
       </Text>
       <Text style={styles.contactActionValue}>
-        support.bookeasy@gmail.com
+        support.byat@gmail.com
       </Text>
     </View>
 
@@ -796,7 +796,7 @@ const handleContact = async (url: string) => {
     }
     activeOpacity={0.75}
     accessibilityRole="button"
-    accessibilityLabel="Call BookEasy Management"
+    accessibilityLabel="Call BYAT Management"
   >
     <View style={styles.contactActionIconBox}>
       <Text style={styles.contactActionIcon}>📞</Text>
@@ -817,7 +817,7 @@ const handleContact = async (url: string) => {
   <View style={styles.contactFooter}>
     <View style={styles.contactStatusDot} />
     <Text style={styles.contactFooterText}>
-      Here to make your BookEasy experience easier
+      Here to make your BYAT experience easier
     </Text>
   </View>
 </View>

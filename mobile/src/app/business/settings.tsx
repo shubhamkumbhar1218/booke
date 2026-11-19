@@ -627,7 +627,7 @@ const qrBookingLink = businessSlug
             {
               mimeType: "image/png",
               dialogTitle:
-                "Share BookEasy QR Code",
+                "Share BBYAT QR Code",
             }
           );
         } catch (error) {

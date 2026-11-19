@@ -146,7 +146,7 @@ export default function CustomerRetentionScreen() {
           customersResponse.status === 403
         ) {
           setError(
-            "Customer Retention requires an eligible subscription. Check your BookEasy plan."
+            "Customer Retention requires an eligible subscription. Check your BYAT plan."
           );
         } else {
           setError(message);
@@ -163,7 +163,7 @@ export default function CustomerRetentionScreen() {
       );
     } catch {
       setError(
-        "Unable to connect to BookEasy. Check your internet connection and try again."
+        "Unable to connect to BYAT. Check your internet connection and try again."
       );
     } finally {
       setLoading(false);

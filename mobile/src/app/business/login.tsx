@@ -194,7 +194,7 @@ if (role === "BUSINESS") {
 
       Alert.alert(
         "Connection error",
-        "Could not connect to the BookEasy server. Please check your internet connection and try again."
+        "Could not connect to the BYAT server. Please check your internet connection and try again."
       );
     } finally {
       setLoading(false);

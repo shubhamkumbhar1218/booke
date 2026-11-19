@@ -406,7 +406,7 @@ async function startOneTimePlanCheckout(plan, billingPeriod = "yearly") {
       key: order.keyId,
       amount: order.amount,
       currency: order.currency,
-      name: "BookEasy",
+      name: "BYAT",
       description:
         billingPeriod === "monthly"
           ? "STARTER Plan — Monthly"
@@ -630,7 +630,7 @@ async function startOneTimePlanCheckout(plan, billingPeriod = "yearly") {
                 letterSpacing: 1,
               }}
             >
-              BOOKEASY BILLING
+              BYAT BILLING
             </p>
 
             <h1 style={{ margin: "6px 0" }}>
@@ -1182,7 +1182,7 @@ async function startOneTimePlanCheckout(plan, billingPeriod = "yearly") {
             <strong>Subscription payment protection</strong>
 <p style={styles.muted}>
   Paid access is not granted simply by clicking Upgrade.
-  BookEasy verifies payments with Razorpay on the backend
+  BYAT verifies payments with Razorpay on the backend
   before activating a paid plan.
 </p>
           </div>
@@ -1262,7 +1262,7 @@ async function startOneTimePlanCheckout(plan, billingPeriod = "yearly") {
             size={14}
             style={{ verticalAlign: "middle" }}
           />{" "}
-          BookEasy plans
+          BYAT plans
         </p>
       </div>
     </div>

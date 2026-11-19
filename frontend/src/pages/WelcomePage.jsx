@@ -18,7 +18,7 @@ const bannerSlides = [
   {
     id: 1,
     theme: "blue",
-    eyebrow: "WELCOME TO BOOKEASY",
+    eyebrow: "BYAT",
     title: "Your Time. Your Booking.",
     description:
       "Discover local businesses and book appointments without waiting in queues.",
@@ -35,7 +35,7 @@ const bannerSlides = [
     id: 2,
     theme: "purple",
     eyebrow: "FOR BUSINESS OWNERS",
-    title: "Grow Your Business with BookEasy",
+    title: "Grow Your Business with BYAT",
     description:
       "Manage appointments, customers and your business from one simple platform.",
     button: "Register Your Business",
@@ -70,7 +70,7 @@ const bannerSlides = [
     title: "Never Miss an Appointment",
     description:
       "Keep customers informed with automatic booking reminders and notifications.",
-    button: "Discover BookEasy",
+    button: "Discover BYAT",
     target: "business",
     image:
       "https://scodclinic.com/assets/scod/expertise/doctor-consultation.png",
@@ -82,10 +82,10 @@ const bannerSlides = [
   {
     id: 5,
     theme: "premium",
-    eyebrow: "BOOKEASY PREMIUM",
+    eyebrow: "BYAT PREMIUM",
     title: "Unlock More. Grow Faster.",
     description:
-      "Get more powerful business tools with BookEasy Premium.",
+      "Get more powerful business tools with BYAT Premium.",
     button: "Explore Premium",
     target: "business",
     image:
@@ -162,7 +162,11 @@ function WelcomePage() {
           <div className="welcome-brand-icon">
             <Store size={28} />
           </div>
-          <span>BookEasy</span>
+          <span>BYAT</span>
+          <br></br>
+          <span className="welcome-brand-tagline">
+            Book Your Appointment Today
+          </span>
         </div>
 
         {/* AUTOMATIC BANNER SLIDER */}
@@ -320,7 +324,7 @@ function WelcomePage() {
             LOCAL SERVICES, MADE EASY
           </p>
 
-          <h1>Welcome to BookEasy</h1>
+          <h1>Welcome to BYAT</h1>
 
           <p>
             Find local businesses or manage

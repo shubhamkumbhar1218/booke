@@ -1,4 +1,3 @@
-
 import React, { useState } from "react";
 import {
   Alert,
@@ -11,7 +10,7 @@ import {
 } from "react-native";
 import { router } from "expo-router";
 
-const BOOKEASY_EMAIL = "support.bookeasy@gmail.com";
+const BOOKEASY_EMAIL = "support.byat@gmail.com";
 const BOOKEASY_PHONE = "+919022284532";
 
 const openContactLink = async (url: string) => {
@@ -30,7 +29,7 @@ const openContactLink = async (url: string) => {
   } catch {
     Alert.alert(
       "Something went wrong",
-      "Please try again or contact BookEasy using another method."
+      "Please try again or contact BYAT using another method."
     );
   }
 };
@@ -40,12 +39,12 @@ const policies = {
     title: "Terms & Conditions",
     sections: [
       [
-        "About BookEasy",
-        "BookEasy provides online booking and business-management tools for businesses and their customers. Features may vary by subscription plan.",
+        "About BYAT",
+        "BYAT provides online booking and business-management tools for businesses and their customers. Features may vary by subscription plan.",
       ],
       [
         "Accounts",
-        "Users must provide accurate information, protect their login credentials, and notify BookEasy of suspected unauthorized access.",
+        "Users must provide accurate information, protect their login credentials, and notify BYAT of suspected unauthorized access.",
       ],
       [
         "Subscriptions and payments",
@@ -57,19 +56,19 @@ const policies = {
       ],
       [
         "Acceptable use",
-        "You must not misuse BookEasy, attempt unauthorized access, submit fraudulent information, or violate applicable law.",
+        "You must not misuse BYAT, attempt unauthorized access, submit fraudulent information, or violate applicable law.",
       ],
       [
         "Availability",
-        "BookEasy may maintain, update, or modify features when reasonably necessary. Uninterrupted service is not guaranteed.",
+        "BYAT may maintain, update, or modify features when reasonably necessary. Uninterrupted service is not guaranteed.",
       ],
       [
         "Liability",
-        "To the extent permitted by applicable law, BookEasy is not responsible for disputes between customers and independent businesses. Rights that cannot legally be excluded remain unaffected.",
+        "To the extent permitted by applicable law, BYAT is not responsible for disputes between customers and independent businesses. Rights that cannot legally be excluded remain unaffected.",
       ],
       [
         "Contact",
-        "For questions about these terms, contact BookEasy Management using the contact options below.",
+        "For questions about these terms, contact BYAT Management using the contact options below.",
       ],
     ],
   },
@@ -79,7 +78,7 @@ const policies = {
     sections: [
       [
         "Information collected",
-        "Depending on how you use BookEasy, information may include account details, contact information, business listings, appointment details, payment references, and technical data.",
+        "Depending on how you use BYAT, information may include account details, contact information, business listings, appointment details, payment references, and technical data.",
       ],
       [
         "How information is used",
@@ -87,11 +86,11 @@ const policies = {
       ],
       [
         "Payments",
-        "Third-party payment providers process payments under their own privacy practices. BookEasy may receive transaction references and payment status.",
+        "Third-party payment providers process payments under their own privacy practices. BYAT may receive transaction references and payment status.",
       ],
       [
         "Sharing",
-        "Information may be shared with the business involved in a booking, service providers supporting BookEasy, or authorities where required by law.",
+        "Information may be shared with the business involved in a booking, service providers supporting BYAT, or authorities where required by law.",
       ],
       [
         "Security and retention",
@@ -99,7 +98,7 @@ const policies = {
       ],
       [
         "Your choices",
-        "You may contact BookEasy to request access, correction, or deletion of personal information where applicable law provides that right.",
+        "You may contact BYAT Management to request access, correction, or deletion of personal information where applicable law provides that right.",
       ],
       [
         "Sensitive information",
@@ -107,7 +106,7 @@ const policies = {
       ],
       [
         "Updates and contact",
-        "This policy may be updated from time to time. For privacy questions, contact BookEasy Management using the contact options below.",
+        "This policy may be updated from time to time. For privacy questions, contact BYAT Management using the contact options below.",
       ],
     ],
   },
@@ -117,15 +116,15 @@ const policies = {
     sections: [
       [
         "Scope",
-        "This policy covers BookEasy subscription payments. Appointments and services provided by independent businesses are subject to the relevant business's own policies.",
+        "This policy covers BYAT subscription payments. Appointments and services provided by independent businesses are subject to the relevant business's own policies.",
       ],
       [
         "Subscription cancellation",
-        "You may request cancellation through available account or payment-provider options, or by contacting BookEasy support. Cancellation does not automatically mean a refund will be issued.",
+        "You may request cancellation through available account or payment-provider options, or by contacting BYAT support. Cancellation does not automatically mean a refund will be issued.",
       ],
       [
         "Requesting a refund",
-        "Contact BookEasy using the email or phone number below. Include your registered account email, payment date, transaction reference, amount, and reason when relevant. Never send passwords, OTPs, or full card details.",
+        "Contact BYAT Management using the email or phone number below. Include your registered account email, payment date, transaction reference, amount, and reason when relevant. Never send passwords, OTPs, or full card details.",
       ],
       [
         "Review",
@@ -133,7 +132,7 @@ const policies = {
       ],
       [
         "Manual processing",
-        "BookEasy does not currently offer an automated in-app refund facility. If a refund is approved, it is processed manually through the relevant payment provider, such as the Razorpay Dashboard when applicable.",
+        "BYAT does not currently offer an automated in-app refund facility. If a refund is approved, it is processed manually through the relevant payment provider, such as the Razorpay Dashboard when applicable.",
       ],
       [
         "Processing time",
@@ -141,7 +140,7 @@ const policies = {
       ],
       [
         "Contact",
-        "For cancellation or refund requests, contact BookEasy Management using the contact options below.",
+        "For cancellation or refund requests, contact BYAT Management using the contact options below.",
       ],
     ],
   },
@@ -164,14 +163,14 @@ export default function LegalScreen() {
           <Text style={styles.back}>‹ Back</Text>
         </TouchableOpacity>
 
-        <Text style={styles.brand}>BookEasy</Text>
+        <Text style={styles.brand}>BYAT</Text>
       </View>
 
       <ScrollView
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        <Text style={styles.eyebrow}>BOOKEASY · LEGAL</Text>
+        <Text style={styles.eyebrow}>BYAT · LEGAL</Text>
         <Text style={styles.heading}>Policies</Text>
 
         <View style={styles.tabs}>
@@ -221,7 +220,7 @@ export default function LegalScreen() {
         {/* BookEasy management contact details */}
         <View style={styles.contactCard}>
           <Text style={styles.contactTitle}>
-            Contact BookEasy Management
+            Contact BYAT Management
           </Text>
 
           <Text style={styles.contactDescription}>
@@ -235,7 +234,7 @@ export default function LegalScreen() {
               openContactLink(`mailto:${BOOKEASY_EMAIL}`)
             }
             accessibilityRole="button"
-            accessibilityLabel={`Email BookEasy at ${BOOKEASY_EMAIL}`}
+            accessibilityLabel={`Email BYAT at ${BOOKEASY_EMAIL}`}
           >
             <Text style={styles.emailIcon}>✉</Text>
             <View style={styles.contactTextContainer}>
@@ -252,7 +251,7 @@ export default function LegalScreen() {
               openContactLink(`tel:${BOOKEASY_PHONE}`)
             }
             accessibilityRole="button"
-            accessibilityLabel="Call BookEasy Management"
+            accessibilityLabel="Call BYAT Management"
           >
             <Text style={styles.phoneIcon}>☎</Text>
             <View style={styles.contactTextContainer}>

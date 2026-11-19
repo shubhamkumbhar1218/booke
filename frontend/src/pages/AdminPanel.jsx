@@ -613,7 +613,7 @@ const categoryOptions = useMemo(() => {
             <Store size={21} />
           </div>
           <div>
-            <strong>BookEasy</strong>
+            <strong>BYAT</strong>
             <span>Administration</span>
           </div>
         </div>
@@ -1322,7 +1322,7 @@ const categoryOptions = useMemo(() => {
         </section>
 
         <footer className="be-footer">
-          <span>BookEasy Administration</span>
+          <span>BYAT Administration</span>
           <span>Business accounts · Subscriptions · Access control</span>
         </footer>
       </main>

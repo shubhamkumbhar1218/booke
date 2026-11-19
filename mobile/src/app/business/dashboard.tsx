@@ -67,9 +67,9 @@ const businessFaqs = [
       "Open Subscription to view your current plan and available subscription options.",
   },
   {
-    question: "How can I contact BookEasy support?",
+    question: "How can I contact BYAT support?",
     answer:
-      "Email support.bookeasy@gmail.com or call +91 9022284532 using the support options on this dashboard.",
+      "Email support.byat@gmail.com or call +91 9022284532 using the support options on this dashboard.",
   },
 ];
 
@@ -207,7 +207,7 @@ useFocusEffect(
   } catch {
     Alert.alert(
       "Unable to open",
-      "Please try again or contact BookEasy Management directly."
+      "Please try again or contact BYAT Management directly."
     );
   }
 };
@@ -656,13 +656,13 @@ onPress={() => {
     <TouchableOpacity
       style={styles.supportContactRow}
       onPress={() =>
-        handleContact("mailto:support.bookeasy@gmail.com")
+        handleContact("mailto:support.byat@gmail.com")
       }
       accessibilityRole="button"
     >
       <Text style={styles.supportContactIcon}>✉️</Text>
       <Text style={styles.supportContactText}>
-        support.bookeasy@gmail.com
+        support.byat@gmail.com
       </Text>
     </TouchableOpacity>
 

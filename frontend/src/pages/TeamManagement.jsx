@@ -360,7 +360,7 @@ const closeWorkHistory = () => {
             <Users size={21} />
           </div>
           <div>
-            <h1>BookEasy</h1>
+            <h1>BYAT</h1>
             <span>Team Management</span>
           </div>
         </div>
@@ -412,7 +412,7 @@ const closeWorkHistory = () => {
 
           <div className="muted" style={{ marginBottom: 18 }}>
             <Clock3 size={16} style={{ verticalAlign: "middle" }} />{" "}
-            BookEasy automatically assigns appointments to eligible
+            BYAT automatically assigns appointments to eligible
             available team members. Customers do not select a team
             member.
           </div>

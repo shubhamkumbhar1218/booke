@@ -20,13 +20,18 @@ export default function HomeScreen() {
         showsVerticalScrollIndicator={false}
       >
         {/* ================= LOGO ================= */}
-        <View style={styles.logoContainer}>
-          <View style={styles.logoIcon}>
-            <Text style={styles.logoSymbol}>⌂</Text>
-          </View>
+<View style={styles.logoContainer}>
+  <View style={styles.logoIcon}>
+    <Text style={styles.logoSymbol}>⌂</Text>
+  </View>
 
-          <Text style={styles.logoText}>BookEasy</Text>
-        </View>
+  <View style={styles.brandTextContainer}>
+    <Text style={styles.logoText}>BYAT</Text>
+    <Text style={styles.tagline}>
+      Book Your Appointment Today
+    </Text>
+  </View>
+</View>
 
         {/* ================= HEADING ================= */}
         <View style={styles.headingContainer}>
@@ -35,7 +40,7 @@ export default function HomeScreen() {
           </Text>
 
           <Text style={styles.title}>
-            Welcome to BookEasy
+            Welcome to BYAT
           </Text>
 
           <Text style={styles.subtitle}>
@@ -547,5 +552,19 @@ legalLinkText: {
 legalLinkSeparator: {
   color: "#94A3B8",
   fontSize: 14,
+},
+
+
+brandTextContainer: {
+  flexDirection: "column",
+  justifyContent: "center",
+},
+
+tagline: {
+  fontSize: 11,
+  fontWeight: "500",
+  color: "#6b7280",
+  marginTop: 3,
+  letterSpacing: 0.2,
 },
 });

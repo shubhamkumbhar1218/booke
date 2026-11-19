@@ -445,7 +445,7 @@ function BookingPages() {
           <Store size={25} />
 
           <span>
-            BookEasy
+            BYAT
           </span>
         </div>
 
@@ -1270,7 +1270,7 @@ function BookingPages() {
       ====================================== */}
 
       <footer className="customer-footer">
-        Powered by BookEasy
+        Powered by BYAT
       </footer>
 
     </div>
