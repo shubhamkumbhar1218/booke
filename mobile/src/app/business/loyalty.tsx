@@ -847,7 +847,7 @@ if (loading) {
         <View style={styles.footer}>
           <Text style={styles.footerBrand}>ROYALTOI REWARDS</Text>
           <Text style={styles.footerNote}>
-            Reward redemption records the redemption in BYAT. It does not
+            Reward redemption records the redemption in BOOKÉ. It does not
             automatically change a booking price or process a payment discount.
           </Text>
         </View>

@@ -879,7 +879,7 @@ const copyQRBookingLink = async () => {
           </div>
 
           <div>
-            <h1>BYAT</h1>
+            <h1>BOOKÉ</h1>
             <span>Business Settings</span>
           </div>
         </div>
@@ -1542,12 +1542,12 @@ const businessFaqs = [
   {
     question: "Why can't I access a feature?",
     answer:
-      "Some features require a specific subscription plan. Check your current plan and the feature's requirements. If you believe you should already have access, contact BYAT support through your established support channel.",
+      "Some features require a specific subscription plan. Check your current plan and the feature's requirements. If you believe you should already have access, contact BOOKÉ support through your established support channel.",
   },
   {
     question: "What should I do if a booking is missing?",
     answer:
-      "Refresh the dashboard and check the appointment date filter. Choose All bookings to remove the date filter. If the appointment is still missing, contact BYAT support.",
+      "Refresh the dashboard and check the appointment date filter. Choose All bookings to remove the date filter. If the appointment is still missing, contact BOOKÉ support.",
   },
   {
     question: "How do I refresh my dashboard?",
@@ -1557,7 +1557,7 @@ const businessFaqs = [
   {
     question: "How can I get further help?",
     answer:
-      "Review the questions above first. For account-specific issues, contact BYAT support using your existing support contact details.",
+      "Review the questions above first. For account-specific issues, contact BOOKÉ support using your existing support contact details.",
   },
 ];
 
@@ -2281,7 +2281,7 @@ const rescheduleBooking = async () => {
           <Store size={25} />
 
           <span>
-            BYAT
+            BOOKÉ
           </span>
         </div>
 
@@ -3472,7 +3472,7 @@ const rescheduleBooking = async () => {
       <div className="business-help-footer">
         <strong>Still need help?</strong>
         <p>
-          Contact BYAT support through your existing
+          Contact BOOKÉ support through your existing
           support channel for account-specific assistance.
         </p>
       </div>
@@ -3679,7 +3679,7 @@ function LoyaltyPage() {
           <div className="brand-icon">🎁</div>
 
           <div>
-            <h1>BYAT</h1>
+            <h1>BOOKÉ</h1>
             <span>Royaltoi Rewards</span>
           </div>
         </div>

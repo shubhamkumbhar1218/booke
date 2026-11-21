@@ -83,7 +83,7 @@ export default function BusinessForgotPassword() {
 
       Alert.alert(
         "Connection error",
-        "Could not connect to the BYAT server."
+        "Could not connect to the BOOKÉ server."
       );
     } finally {
       setLoading(false);

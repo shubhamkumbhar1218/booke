@@ -342,7 +342,7 @@ try {
 
       // ==================================================
 console.log(
-  "BYAT: Booking created successfully."
+  "BOOKÉ: Booking created successfully."
 );
 
 // REGISTER PUSH TOKEN WITHOUT BLOCKING BOOKING CONFIRMATION
@@ -354,17 +354,17 @@ void (async () => {
     );
 
     console.log(
-      "BYAT: Registering customer push token..."
+      "BOOKÉ: Registering customer push token..."
     );
 
     await registerPushTokenWithBackend("customer");
 
     console.log(
-      "BYAT: Customer push token registered."
+      "BOOKÉ: Customer push token registered."
     );
   } catch (pushError) {
     console.log(
-      "BYAT: Push token registration failed:",
+      "BOOKÉ: Push token registration failed:",
       pushError
     );
   }

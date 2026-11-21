@@ -151,7 +151,7 @@ const loadServices = async () => {
 
     Alert.alert(
       "Connection error",
-      "Could not connect to the BYAT server."
+      "Could not connect to the BOOKÉ server."
     );
   } finally {
     setLoading(false);
@@ -422,7 +422,7 @@ const body = {
 
     Alert.alert(
       "Connection error",
-      "Could not connect to the BYAT server."
+      "Could not connect to the BOOKÉ server."
     );
   } finally {
     setSaving(false);
@@ -491,7 +491,7 @@ const body = {
 
       Alert.alert(
         "Connection error",
-        "Could not connect to the BYAT server."
+        "Could not connect to the BOOKÉ server."
       );
     } finally {
       setDeletingId(null);

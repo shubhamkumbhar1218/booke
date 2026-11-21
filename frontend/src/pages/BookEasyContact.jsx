@@ -15,7 +15,7 @@ function BookEasyContact() {
       </span>
 
       <h2 id="bookeasy-contact-title">
-        Need a hand with <span>BYAT?</span>
+        Need a hand with <span>BOOKÉ?</span>
       </h2>
 
       <p className="bookeasy-contact__description">
@@ -31,7 +31,7 @@ function BookEasyContact() {
           <span className="bookeasy-contact__action-icon">✉</span>
           <span className="bookeasy-contact__action-text">
             <small>Email our team</small>
-            <strong>support.byat@gmail.com</strong>
+            <strong>support.booke@gmail.com</strong>
           </span>
           <span className="bookeasy-contact__arrow" aria-hidden="true">
             ↗
@@ -55,7 +55,7 @@ function BookEasyContact() {
 
       <div className="bookeasy-contact__footer">
         <span className="bookeasy-contact__status-dot" />
-        Here to make your BYAT experience easier
+        Here to make your BOOKÉ experience easier
       </div>
     </section>
   );

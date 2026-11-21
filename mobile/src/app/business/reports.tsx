@@ -583,7 +583,7 @@ export default function BusinessReports() {
             </View>
 
             <Text style={styles.footerNote}>
-              Revenue figures are based on the totals returned by BYAT.
+              Revenue figures are based on the totals returned by BOOKÉ.
               Check completed bookings and payment records for reconciliation.
             </Text>
           </>

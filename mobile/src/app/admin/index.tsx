@@ -1367,7 +1367,7 @@ const hasUnsavedChanges =
           <View>
             <View style={styles.header}>
               <View style={styles.headerInfo}>
-                <Text style={styles.eyebrow}>BYAT MANAGEMENT</Text>
+                <Text style={styles.eyebrow}>BOOKÉ MANAGEMENT</Text>
                 <Text style={styles.title}>Admin Panel</Text>
                 <Text style={styles.subtitle}>
                   Manage businesses and booking statistics
@@ -1416,7 +1416,7 @@ const hasUnsavedChanges =
     </Text>
 
     <Text style={styles.statLabel}>
-      Total BYAT Revenue
+      Total BOOKÉ Revenue
     </Text>
 
     <Text style={styles.ownerDetail}>

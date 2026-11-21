@@ -256,8 +256,8 @@ export default function BusinessSubscription() {
 }
 
       const paymentData = await RazorpayCheckout.open({
-        description: `BYAT STARTER ${selectedBillingPeriod} plan`,
-        name: "BYAT",
+        description: `BOOKÉ STARTER ${selectedBillingPeriod} plan`,
+        name: "BOOKÉ",
         currency: result.currency || "INR",
         key: result.keyId,
         amount: result.amount,
@@ -310,7 +310,7 @@ const handleContact = async (url: string) => {
   } catch {
     Alert.alert(
       "Unable to open",
-      "Please try again or contact BYAT Management directly."
+      "Please try again or contact BOOKÉ Management directly."
     );
   }
 };
@@ -416,7 +416,7 @@ const handleContact = async (url: string) => {
   <View style={styles.headerText}>
     <Text style={styles.heading}>Subscription</Text>
     <Text style={styles.muted}>
-      Manage your BYAT plan
+      Manage your BOOKÉ plan
     </Text>
   </View>
   <Text style={styles.crown}>*</Text>
@@ -737,7 +737,7 @@ const handleContact = async (url: string) => {
           <Text style={styles.noteTitle}>Secure subscription checkout</Text>
 <Text style={styles.noteText}>
   Complete your payment securely through Razorpay. Your plan will
-  update after BYAT verifies the payment.
+  update after BOOKÉ verifies the payment.
 </Text>
         </View>
 
@@ -750,7 +750,7 @@ const handleContact = async (url: string) => {
 
     <View style={styles.contactHeadingContainer}>
       <Text style={styles.contactEyebrow}>
-        BYAT SUPPORT
+        BOOKÉ SUPPORT
       </Text>
 
       <Text style={styles.contactTitle}>
@@ -767,11 +767,11 @@ const handleContact = async (url: string) => {
   <TouchableOpacity
     style={styles.contactAction}
     onPress={() =>
-      handleContact("mailto:support.byat@gmail.com")
+      handleContact("mailto:support.booke@gmail.com")
     }
     activeOpacity={0.75}
     accessibilityRole="button"
-    accessibilityLabel="Email BYAT Management"
+    accessibilityLabel="Email BOOKÉ Management"
   >
     <View style={styles.contactActionIconBox}>
       <Text style={styles.contactActionIcon}>✉️</Text>
@@ -782,7 +782,7 @@ const handleContact = async (url: string) => {
         Email our team
       </Text>
       <Text style={styles.contactActionValue}>
-        support.byat@gmail.com
+        support.booke@gmail.com
       </Text>
     </View>
 
@@ -796,7 +796,7 @@ const handleContact = async (url: string) => {
     }
     activeOpacity={0.75}
     accessibilityRole="button"
-    accessibilityLabel="Call BYAT Management"
+    accessibilityLabel="Call BOOKÉ Management"
   >
     <View style={styles.contactActionIconBox}>
       <Text style={styles.contactActionIcon}>📞</Text>
@@ -817,7 +817,7 @@ const handleContact = async (url: string) => {
   <View style={styles.contactFooter}>
     <View style={styles.contactStatusDot} />
     <Text style={styles.contactFooterText}>
-      Here to make your BYAT experience easier
+      Here to make your BOOKÉ experience easier
     </Text>
   </View>
 </View>

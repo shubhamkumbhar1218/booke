@@ -87,7 +87,7 @@ function ResetPassword() {
       </h1>
 
       <p className="reset-password-subtitle">
-        Create a new password for your BYAT account.
+        Create a new password for your BOOKÉ account.
       </p>
 
       <form

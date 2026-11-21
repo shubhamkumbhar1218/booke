@@ -107,17 +107,17 @@ const faqs = [
   {
     question: "What if my booking is not confirmed?",
     answer:
-      "Open My Bookings to check the latest status. If you need assistance, contact the business or BYAT Management.",
+      "Open My Bookings to check the latest status. If you need assistance, contact the business or BOOKÉ Management.",
   },
   {
     question: "Do I need to register to book?",
     answer:
-      "BYAT supports customer bookings without requiring a customer account. Follow the booking instructions shown for the selected business.",
+      "BOOKÉ supports customer bookings without requiring a customer account. Follow the booking instructions shown for the selected business.",
   },
   {
-    question: "How do I contact BYAT support?",
+    question: "How do I contact BOOKÉ support?",
     answer:
-      "Email support.byat@gmail.com or call +91 9022284532 for help.",
+      "Email support.booke@gmail.com or call +91 9022284532 for help.",
   },
 ];
 
@@ -710,13 +710,13 @@ if (selectedCategory !== "All") {
             <TouchableOpacity
               style={styles.supportContactRow}
               onPress={() =>
-                handleContact("mailto:support.bookeasy@gmail.com")
+                handleContact("mailto:support.booke@gmail.com")
               }
               accessibilityRole="button"
             >
               <Text style={styles.supportContactIcon}>✉️</Text>
               <Text style={styles.supportContactText}>
-                support.bookeasy@gmail.com
+                support.booke@gmail.com
               </Text>
             </TouchableOpacity>
 
@@ -813,7 +813,7 @@ if (selectedCategory !== "All") {
               <TouchableOpacity
                 onPress={() =>
                   handleContact(
-                    "mailto:support.bookeasy@gmail.com"
+                    "mailto:support.booke@gmail.com"
                   )
                 }
                 accessibilityRole="button"

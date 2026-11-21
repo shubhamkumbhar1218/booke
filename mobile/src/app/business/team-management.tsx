@@ -457,7 +457,7 @@ const body = {
       console.log("Save staff error:", error);
       Alert.alert(
         "Connection error",
-        "Could not connect to the BYAT server."
+        "Could not connect to the BOOKÉ server."
       );
     } finally {
       setSaving(false);
@@ -517,7 +517,7 @@ const body = {
       console.log("Change staff status error:", error);
       Alert.alert(
         "Connection error",
-        "Could not connect to the BookEasy server."
+        "Could not connect to the BOOKÉ server."
       );
     } finally {
       setProcessingId(null);
@@ -828,7 +828,7 @@ const filteredStaff = staff.filter((member) => {
             Automatic team assignment
           </Text>
           <Text style={styles.infoText}>
-            BYAT assigns each appointment to an eligible,
+            BOOKÉ assigns each appointment to an eligible,
             available team member. Customers do not need to
             choose a team member.
           </Text>

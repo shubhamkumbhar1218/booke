@@ -123,7 +123,7 @@ const [rescheduleDateString, setRescheduleDateString] = useState("");
 
       Alert.alert(
         "Connection error",
-        "Could not connect to the BYAT server."
+        "Could not connect to the BOOKÉ server."
       );
     } finally {
       setLoading(false);
@@ -372,7 +372,7 @@ const handleReschedule = async () => {
 
     Alert.alert(
       "Connection error",
-      "Could not connect to the BYAT server."
+      "Could not connect to the BOOKÉ server."
     );
   } finally {
     setActionLoading(null);
@@ -429,7 +429,7 @@ const handleReschedule = async () => {
 
       Alert.alert(
         "Connection error",
-        "Could not connect to the BYAT server."
+        "Could not connect to the BOOKÉ server."
       );
     } finally {
       setActionLoading(null);

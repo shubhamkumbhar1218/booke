@@ -14,7 +14,7 @@ export default function RootLayout() {
     if (isExpoGo) {
       console.log("BOOKEASY: Expo Go detected.");
       console.log(
-        "BYAT: Remote push notifications require a native development build."
+        "BOOKÉ: Remote push notifications require a native development build."
       );
       return;
     }

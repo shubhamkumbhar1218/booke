@@ -58,9 +58,9 @@ const faqs = [
       "Enter a business name, location, or service in the search box. You can also filter by category and sort the results.",
   },
   {
-    question: "How do I contact BYAT support?",
+    question: "How do I contact BOOKÉ support?",
     answer:
-      "Use the existing BYAT contact section on this page to find the available support contact options.",
+      "Use the existing BOOKÉ contact section on this page to find the available support contact options.",
   },
 ];
 
@@ -317,7 +317,7 @@ const categories = [
     </div>
 
     <div>
-      <h1>BYAT</h1>
+      <h1>BOOKÉ</h1>
       <span>Find & Book Local Services</span>
     </div>
   </div>
@@ -1175,7 +1175,7 @@ const categories = [
             fontSize: "12px",
           }}
         >
-          © {new Date().getFullYear()} BYAT
+          © {new Date().getFullYear()} BOOKÉ
         </span>
       </footer>
 

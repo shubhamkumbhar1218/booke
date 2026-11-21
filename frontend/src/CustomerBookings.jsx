@@ -477,7 +477,7 @@ await Promise.all(
       <header className="customer-header">
         <div className="brand">
           <Store size={25} />
-          <span>BYAT</span>
+          <span>BOOKÉ</span>
         </div>
 
         <span className="customer-header-text">
@@ -647,7 +647,7 @@ await Promise.all(
         <div className="royaltoi-header">
           <div>
             <span className="royaltoi-eyebrow">
-              BYAT REWARDS
+              BOOKÉ REWARDS
             </span>
 
             <h2>🎁 {loyalty.program.name}</h2>
@@ -760,7 +760,7 @@ await Promise.all(
       <div className="royaltoi-header">
         <div>
           <span className="royaltoi-eyebrow">
-            BYAT REWARDS
+            BOOKÉ REWARDS
           </span>
 
           <h2>🎁 Royaltoi Rewards</h2>
@@ -1090,7 +1090,7 @@ await Promise.all(
       ================================= */}
 
       <footer className="customer-footer">
-        Powered by BYAT
+        Powered by BOOKÉ
       </footer>
     </div>
   );

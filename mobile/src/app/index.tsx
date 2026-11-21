@@ -26,7 +26,7 @@ export default function HomeScreen() {
   </View>
 
   <View style={styles.brandTextContainer}>
-    <Text style={styles.logoText}>BYAT</Text>
+    <Text style={styles.logoText}>BOOKÉ</Text>
     <Text style={styles.tagline}>
       Book Your Appointment Today
     </Text>
@@ -40,7 +40,7 @@ export default function HomeScreen() {
           </Text>
 
           <Text style={styles.title}>
-            Welcome to BYAT
+            Welcome to BOOKÉ
           </Text>
 
           <Text style={styles.subtitle}>
