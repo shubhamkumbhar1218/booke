@@ -767,7 +767,7 @@ const handleContact = async (url: string) => {
   <TouchableOpacity
     style={styles.contactAction}
     onPress={() =>
-      handleContact("mailto:support.booke@gmail.com")
+      handleContact("mailto:bookesupport@gmail.com")
     }
     activeOpacity={0.75}
     accessibilityRole="button"
@@ -782,7 +782,7 @@ const handleContact = async (url: string) => {
         Email our team
       </Text>
       <Text style={styles.contactActionValue}>
-        support.booke@gmail.com
+        bookesupport@gmail.com
       </Text>
     </View>
 

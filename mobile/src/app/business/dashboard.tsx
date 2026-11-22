@@ -69,7 +69,7 @@ const businessFaqs = [
   {
     question: "How can I contact BOOKÉ support?",
     answer:
-      "Email support.booke@gmail.com or call +91 9022284532 using the support options on this dashboard.",
+      "Email bookesupport@gmail.com or call +91 9022284532 using the support options on this dashboard.",
   },
 ];
 
@@ -656,13 +656,13 @@ onPress={() => {
     <TouchableOpacity
       style={styles.supportContactRow}
       onPress={() =>
-        handleContact("mailto:support.booke@gmail.com")
+        handleContact("mailto:bookesupport@gmail.com")
       }
       accessibilityRole="button"
     >
       <Text style={styles.supportContactIcon}>✉️</Text>
       <Text style={styles.supportContactText}>
-        support.booke@gmail.com
+        bookesupport@gmail.com
       </Text>
     </TouchableOpacity>
 

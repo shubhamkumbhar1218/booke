@@ -10,7 +10,7 @@ import {
 } from "react-native";
 import { router } from "expo-router";
 
-const BOOKEASY_EMAIL = "support.booke@gmail.com";
+const BOOKEASY_EMAIL = "bookesupport@gmail.com";
 const BOOKEASY_PHONE = "+919022284532";
 
 const openContactLink = async (url: string) => {

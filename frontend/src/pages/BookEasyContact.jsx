@@ -11,7 +11,7 @@ function BookEasyContact() {
       </div>
 
       <span className="bookeasy-contact__eyebrow">
-        WE’RE HERE TO HELP
+        WHERE HERE TO HELP
       </span>
 
       <h2 id="bookeasy-contact-title">
@@ -26,12 +26,12 @@ function BookEasyContact() {
       <div className="bookeasy-contact__actions">
         <a
           className="bookeasy-contact__action bookeasy-contact__action--email"
-          href="mailto:support.bookeasy@gmail.com"
+          href="mailto:bookesupport@gmail.com"
         >
           <span className="bookeasy-contact__action-icon">✉</span>
           <span className="bookeasy-contact__action-text">
             <small>Email our team</small>
-            <strong>support.booke@gmail.com</strong>
+            <strong>bookesupport@gmail.com</strong>
           </span>
           <span className="bookeasy-contact__arrow" aria-hidden="true">
             ↗
