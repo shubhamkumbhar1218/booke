@@ -165,7 +165,7 @@ function WelcomePage() {
           <span>BOOKÉ</span>
           <br></br>
           <span className="welcome-brand-tagline">
-            Book Your Appointment Today
+            Your Time, Your Booking.
           </span>
         </div>
 
