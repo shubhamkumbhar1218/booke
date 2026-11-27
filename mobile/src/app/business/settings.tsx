@@ -561,11 +561,11 @@ const getBookingLink = () => {
     return "";
   }
 
-  return `https://bookeasy-2fbhokhk0-friendship-app.vercel.app/book/${businessSlug}`;
+  return `https://booke-zeta.vercel.app/book/${businessSlug}`;
 };
 
 const qrBookingLink = businessSlug
-  ? `https://bookeasy-2fbhokhk0-friendship-app.vercel.app/book/${businessSlug}`
+  ? `https://booke-zeta.vercel.app/book/${businessSlug}`
   : "";
 
 
@@ -992,7 +992,7 @@ const qrBookingLink = businessSlug
             <QRCode
               value={
                 qrBookingLink ||
-                "https://bookeasy-2fbhokhk0-friendship-app.vercel.app"
+                "https://booke-zeta.vercel.app"
               }
               size={200}
               color="#111827"
