@@ -157,17 +157,21 @@ function WelcomePage() {
     <div className="welcome-page">
       <div className="welcome-container">
 
-        {/* Logo */}
-        <div className="welcome-brand">
-          <div className="welcome-brand-icon">
-            <Store size={28} />
-          </div>
-          <span>BOOKÉ</span>
-          <br></br>
-          <span className="welcome-brand-tagline">
-            Your Time, Your Booking.
-          </span>
-        </div>
+
+{/* Premium BOOKÉ Brand */}
+<div className="welcome-brand">
+  <div className="welcome-brand-icon">
+    <Store size={28} />
+  </div>
+
+  <div className="welcome-brand-text">
+    <span className="welcome-brand-name">B O O K É</span>
+    <span className="welcome-brand-tagline">
+      YOUR TIME. YOUR BOOKING.
+    </span>
+  </div>
+</div>
+
 
         {/* AUTOMATIC BANNER SLIDER */}
         <section

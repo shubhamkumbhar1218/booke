@@ -146,89 +146,6 @@ const handleResetPassword = async () => {
   }
 };
 
-
-
-  // const handleResetPassword = async () => {
-  //   if (!password || !confirmPassword) {
-  //     Alert.alert("Required", "Please enter both passwords.");
-  //     return;
-  //   }
-
-  //   if (password.length < 6) {
-  //     Alert.alert(
-  //       "Invalid Password",
-  //       "Password must be at least 6 characters."
-  //     );
-  //     return;
-  //   }
-
-  //   if (password !== confirmPassword) {
-  //     Alert.alert("Password Error", "Passwords do not match.");
-  //     return;
-  //   }
-
-  //   if (!token) {
-  //     Alert.alert(
-  //       "Invalid Link",
-  //       "The password reset link is invalid."
-  //     );
-  //     return;
-  //   }
-
-  //   try {
-  //     setLoading(true);
-
-  //     const url = `${API_URL}/auth/reset-password/${token}`;
-
-  //     console.log("RESET PASSWORD URL:", url);
-
-  //     const response = await fetch(url, {
-  //       method: "POST",
-  //       headers: {
-  //         "Content-Type": "application/json",
-  //       },
-  //       body: JSON.stringify({
-  //         password,
-  //       }),
-  //     });
-
-  //     const data = await response.json();
-
-  //     console.log("RESET PASSWORD STATUS:", response.status);
-  //     console.log("RESET PASSWORD RESPONSE:", data);
-
-  //     if (!response.ok) {
-  //       Alert.alert(
-  //         "Reset Failed",
-  //         data.message || "Unable to reset password."
-  //       );
-  //       return;
-  //     }
-
-  //     Alert.alert(
-  //       "Success",
-  //       "Your password has been reset successfully.",
-  //       [
-  //         {
-  //           text: "Go to Login",
-  //           onPress: () => {
-  //             router.replace("/business/login");
-  //           },
-  //         },
-  //       ]
-  //     );
-  //   } catch (error) {
-  //     console.log("RESET PASSWORD ERROR:", error);
-
-  //     Alert.alert(
-  //       "Connection Error",
-  //       "Could not connect to the BookEasy server."
-  //     );
-  //   } finally {
-  //     setLoading(false);
-  //   }
-  // };
-
   return (
     <View style={styles.container}>
       <View style={styles.card}>
@@ -237,7 +154,7 @@ const handleResetPassword = async () => {
         <Text style={styles.title}>Reset Password</Text>
 
         <Text style={styles.subtitle}>
-          Create a new password for your BookEasy account.
+          Create a new password for your BOOKÉ account.
         </Text>
 
         <Text style={styles.label}>New Password</Text>

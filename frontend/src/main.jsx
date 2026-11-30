@@ -204,7 +204,7 @@ function Auth({ onLogin, initialMode = "login" }) {
 
           <div className="brand">
             <Store size={28} />
-            <span>BookEasy</span>
+            <span>BOOKÉ</span>
           </div>
 
           <h1>Forgot Password?</h1>
@@ -272,7 +272,7 @@ function Auth({ onLogin, initialMode = "login" }) {
 
         <div className="brand">
           <Store size={28} />
-          <span>BookEasy</span>
+          <span>BOOKÉ</span>
         </div>
 
         <h1>
