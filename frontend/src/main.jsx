@@ -1389,11 +1389,6 @@ function Dashboard({ user, logout }) {
     // Healthcare business detection
   const HEALTHCARE_BUSINESS_TYPES = new Set([
     "hospital",
-    "dental clinic",
-    "doctor / clinic",
-    "physiotherapy",
-    "diagnostic lab",
-    "pet clinic / veterinary",
   ]);
 
   const isHealthcareBusiness = HEALTHCARE_BUSINESS_TYPES.has(

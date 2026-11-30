@@ -1,4 +1,3 @@
-
 import Staff from "../models/Staff.js";
 import Booking from "../models/Booking.js";
 import BookingSlotLock from "../models/BookingSlotLock.js";
@@ -6,11 +5,6 @@ import { getBookingLockMinutes } from "./bookingSlotLocks.js";
 
 const HEALTHCARE_BUSINESS_TYPES = new Set([
   "hospital",
-  "dental clinic",
-  "doctor / clinic",
-  "physiotherapy",
-  "diagnostic lab",
-  "pet clinic / veterinary",
 ]);
 
 const requiresExplicitServiceStaff = (business) =>

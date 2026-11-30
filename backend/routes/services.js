@@ -13,11 +13,6 @@ const router = express.Router();
 // Healthcare businesses require explicit service-wise staff eligibility.
 const HEALTHCARE_BUSINESS_TYPES = new Set([
   "hospital",
-  "dental clinic",
-  "doctor / clinic",
-  "physiotherapy",
-  "diagnostic lab",
-  "pet clinic / veterinary",
 ]);
 
 const requiresExplicitServiceStaff = (business) =>
