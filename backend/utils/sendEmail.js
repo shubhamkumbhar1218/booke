@@ -12,7 +12,7 @@ const resend = new Resend(process.env.RESEND_API_KEY);
 const sendEmail = async ({ to, subject, html }) => {
   try {
     const { data, error } = await resend.emails.send({
-      from: "BookEasy <onboarding@resend.dev>",
+      from: process.env.RESEND_FROM_EMAIL,
       to: [to],
       subject,
       html,
