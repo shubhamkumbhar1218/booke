@@ -10,7 +10,7 @@ import { normalizeBusinessType } from "../utils/businessTypes.js";
 
 const router = express.Router();
 
-console.log("BOOKEASY AUTH ROUTE LOADED");
+console.log("BOOKÉ AUTH ROUTE LOADED");
 
 router.post("/register", async (req, res) => {
   try {
@@ -228,12 +228,12 @@ router.post("/forgot-password", async (req, res) => {
 
     await sendEmail({
       to: user.email,
-      subject: "BookEasy - Reset Your Password",
+      subject: "BOOKÉ - Reset Your Password",
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: auto; padding: 30px;">
-          <h2>BookEasy Password Reset</h2>
+          <h2>BOOKÉ Password Reset</h2>
           <p>Hello ${user.name || "there"},</p>
-          <p>We received a request to reset your BookEasy password.</p>
+          <p>We received a request to reset your BOOKÉ password.</p>
           <p>
             <a href="${resetUrl}"
                style="display:inline-block;padding:12px 20px;background:#2563eb;color:#fff;text-decoration:none;border-radius:6px;">
