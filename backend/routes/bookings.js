@@ -58,18 +58,11 @@ const isTeamManagementEnabled = (business) => {
 };
 
 // Check whether this business belongs to a healthcare category.
-const isHealthcareBusiness = (business) => {
-  const healthcareTypes = new Set([
-    "hospital",
-    "dental clinic",
-    "doctor / clinic",
-    "physiotherapy",
-    "diagnostic lab",
-    "pet clinic / veterinary",
-  ]);
-
-  return healthcareTypes.has(
-    String(business?.businessType || "").trim().toLowerCase()
+// Check whether this business is a hospital.
+const isHospitalBusiness = (business) => {
+  return (
+    String(business?.businessType || "").trim().toLowerCase() ===
+    "hospital"
   );
 };
 
@@ -351,7 +344,7 @@ router.get("/availability", async (req, res) => {
 
     const teamEnabled = isTeamManagementEnabled(business);
 
-    if (isHealthcareBusiness(business) && !teamEnabled) {
+    if (isHospitalBusiness(business) && !teamEnabled) {
   return res.json({
     date,
     slots: [],
@@ -699,10 +692,10 @@ router.post("/public", async (req, res) => {
 
     const teamEnabled = isTeamManagementEnabled(business);
 
-    if (isHealthcareBusiness(business) && !teamEnabled) {
+    if (isHospitalBusiness(business) && !teamEnabled) {
   return res.status(403).json({
     message:
-      "Healthcare bookings require an active Team Management subscription and eligible staff.",
+      "Hospital bookings require an active Team Management subscription and eligible staff.",
   });
 }
 
@@ -2004,10 +1997,10 @@ router.patch("/:id/reschedule", authMiddleware, async (req, res) => {
 
     const teamEnabled = isTeamManagementEnabled(business);
 
-    if (isHealthcareBusiness(business) && !teamEnabled) {
+    if (isHospitalBusiness(business) && !teamEnabled) {
   return res.status(403).json({
     message:
-      "Healthcare bookings require an active Team Management subscription and eligible staff.",
+      "Hospital bookings require an active Team Management subscription and eligible staff.",
   });
 }
 
