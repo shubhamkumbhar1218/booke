@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { BackHandler } from "react-native";
+// import { BackHandler } from "react-native";
 import {
   ActivityIndicator,
   Alert,
@@ -156,19 +156,19 @@ useFocusEffect(
   }, [loadDashboard])
 );
 
-  useEffect(() => {
-  const backAction = () => {
-    router.replace("/");
-    return true;
-  };
+//   useEffect(() => {
+//   const backAction = () => {
+//     router.replace("/");
+//     return true;
+//   };
 
-  const backHandler = BackHandler.addEventListener(
-    "hardwareBackPress",
-    backAction
-  );
+//   const backHandler = BackHandler.addEventListener(
+//     "hardwareBackPress",
+//     backAction
+//   );
 
-  return () => backHandler.remove();
-}, []);
+//   return () => backHandler.remove();
+// }, []);
 
   const handleRefresh = () => {
     setRefreshing(true);

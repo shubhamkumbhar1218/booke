@@ -694,7 +694,7 @@ const categoryOptions = useMemo(() => {
           
 <MetricCard
   icon={CreditCard}
-  label="Total BookEasy Revenue"
+  label="Total BOOKÉ Revenue"
   value={
     revenueLoading
       ? "Loading..."
