@@ -7,15 +7,14 @@ import User from "../models/User.js";
 import Notification from "../models/Notification.js";
 import { normalizePhone } from "../utils/normalizePhone.js";
 import PLANS from "../config/plans.js";
+import Staff from "../models/Staff.js";
 import { requireFeature } from "../middleware/requireFeature.js";
 import {
   sendPushForNotification,
 } from "../utils/sendPushNotification.js";
 import { getBookingQuotaCycle } from "../utils/bookingQuota.js";
 import { awardLoyaltyVisit } from "../utils/loyaltyService.js";
-import Staff from "../models/Staff.js";
 import BookingSlotLock from "../models/BookingSlotLock.js";
-
 import {
   getEligibleStaffForSlot,
   prepareStaffAvailabilityContext,
@@ -342,7 +341,22 @@ router.get("/availability", async (req, res) => {
       });
     }
 
-    const teamEnabled = isTeamManagementEnabled(business);
+let teamEnabled = isTeamManagementEnabled(business);
+
+// If a salon has no active staff, use business-level availability.
+if (
+  teamEnabled &&
+  String(business.businessType || "").toLowerCase() === "salon"
+) {
+  const activeStaffCount = await Staff.countDocuments({
+    businessId: business._id,
+    isActive: true,
+  });
+
+  if (activeStaffCount === 0) {
+    teamEnabled = false;
+  }
+}
 
     if (isHospitalBusiness(business) && !teamEnabled) {
   return res.json({
@@ -687,12 +701,29 @@ router.post("/public", async (req, res) => {
       startTime.getTime() + durationMinutes * 60000
     );
 
-    const bookingSlot =
-      `${businessId}_${startTime.toISOString()}`;
 
-    const teamEnabled = isTeamManagementEnabled(business);
+const bookingSlot =
+  `${businessId}_${startTime.toISOString()}`;
 
-    if (isHospitalBusiness(business) && !teamEnabled) {
+let teamEnabled = isTeamManagementEnabled(business);
+
+// If a salon has no active staff, use business-level booking.
+if (
+  teamEnabled &&
+  String(business.businessType || "").trim().toLowerCase() === "salon"
+) {
+  const activeStaffCount = await Staff.countDocuments({
+    businessId: business._id,
+    isActive: true,
+  });
+
+  if (activeStaffCount === 0) {
+    teamEnabled = false;
+  }
+}
+
+if (isHospitalBusiness(business) && !teamEnabled) {
+
   return res.status(403).json({
     message:
       "Hospital bookings require an active Team Management subscription and eligible staff.",
