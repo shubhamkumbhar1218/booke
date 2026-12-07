@@ -346,7 +346,7 @@ let teamEnabled = isTeamManagementEnabled(business);
 // If a salon has no active staff, use business-level availability.
 if (
   teamEnabled &&
-  String(business.businessType || "").toLowerCase() === "salon"
+  String(business.businessType || "").trim().toLowerCase() === "salon"
 ) {
   const activeStaffCount = await Staff.countDocuments({
     businessId: business._id,
@@ -2026,7 +2026,22 @@ router.patch("/:id/reschedule", authMiddleware, async (req, res) => {
     // CHECK WHETHER TEAM MANAGEMENT IS ACTIVE
     // --------------------------------------------------
 
-    const teamEnabled = isTeamManagementEnabled(business);
+let teamEnabled = isTeamManagementEnabled(business);
+
+// If a salon has no active staff, use business-level booking.
+if (
+  teamEnabled &&
+  String(business.businessType || "").trim().toLowerCase() === "salon"
+) {
+  const activeStaffCount = await Staff.countDocuments({
+    businessId: business._id,
+    isActive: true,
+  });
+
+  if (activeStaffCount === 0) {
+    teamEnabled = false;
+  }
+}
 
     if (isHospitalBusiness(business) && !teamEnabled) {
   return res.status(403).json({
