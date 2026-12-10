@@ -8,7 +8,8 @@ import {
   ChevronRight,
   Pause,
   Play,
-  Sparkles
+  Sparkles,
+  Download
 } from "lucide-react";
 
 import "../styles/WelcomePage.css";
@@ -171,6 +172,30 @@ function WelcomePage() {
     </span>
   </div>
 </div>
+
+{/* Download BOOKÉ Android App */}
+<a
+  href="https://shubhamkumbhar1218.github.io/BookE-Download/"
+  target="_blank"
+  rel="noopener noreferrer"
+  style={{
+    display: "inline-flex",
+    alignItems: "center",
+    gap: "8px",
+    padding: "10px 18px",
+    marginTop: "16px",
+    marginBottom: "20px",
+    borderRadius: "25px",
+    background: "#208AEF",
+    color: "#ffffff",
+    textDecoration: "none",
+    fontWeight: "600",
+    fontSize: "14px"
+  }}
+>
+  <Download size={18} />
+  Download App
+</a>
 
 
         {/* AUTOMATIC BANNER SLIDER */}

@@ -1,0 +1,36 @@
+
+# Dependencies (installed during cloud build)
+node_modules/
+
+# Expo caches
+.expo/
+.expo-shared/
+
+# Git
+.git/
+.gitignore
+
+# Local build output
+dist/
+build/
+coverage/
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+*.tmp
+*.temp
+
+# Android generated artifacts
+*.apk
+*.aab
+
+# macOS and Windows junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
