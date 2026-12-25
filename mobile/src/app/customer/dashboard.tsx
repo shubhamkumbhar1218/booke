@@ -157,7 +157,7 @@ useEffect(() => {
   } catch {
     Alert.alert(
       "Unable to open",
-      "Please try again or contact BookEasy Management directly."
+      "Please try again or contact BOOKÉ Management directly."
     );
   }
 };
@@ -819,7 +819,7 @@ if (selectedCategory !== "All") {
                 accessibilityRole="button"
               >
                 <Text style={styles.faqSupportLink}>
-                  Contact BookEasy Support
+                  Contact BOOKÉ Support
                 </Text>
               </TouchableOpacity>
 
